@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="40" height="40" role="img" aria-label="레인보우 심볼">
+<path d="M 35 35 L 29 35 A 6 6 0 0 1 35 29 Z" fill="#6480B4"></path>
+<path d="M 23 35 A 12 12 0 0 1 35 23" fill="none" stroke="#7FAE72" stroke-width="5" stroke-linecap="butt"></path>
+<path d="M 14 35 A 21 21 0 0 1 35 14" fill="none" stroke="#E8A15A" stroke-width="5" stroke-linecap="butt"></path>
+<path d="M 5 35 A 30 30 0 0 1 35 5" fill="none" stroke="#E4886F" stroke-width="5" stroke-linecap="butt"></path>
+</svg>

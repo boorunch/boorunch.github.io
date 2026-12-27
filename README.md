@@ -8,3 +8,4 @@ https://boorunch.github.io/ 에 공개되는 정적 페이지. 빌드 과정이 
 - `img/room-*.webp`: 집순 예비 사진(CC0). `img/og.png`: 링크를 공유할 때 보이는 이미지.
 - 글꼴은 자주 쓰는 한글 2,350자만 담았다. 빠진 글자는 기기 기본 글꼴로 보인다.
 - 도메인을 연결하면 `index.html`의 `https://boorunch.github.io/` 세 곳(canonical, og:url, og:image)을 새 주소로 바꾼다.
+- `img/rainbow-home.webp`, `img/rainbow-care.webp`: 레인보우케어 프로토타입을 찍은 시안 화면. 출시하면 실제 화면으로 바꾼다.
